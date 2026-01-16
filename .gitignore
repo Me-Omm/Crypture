@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Electron build
+dist/
+*.exe
+
+# React build
+Crypture/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

@@ -1,0 +1,39 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "description": "Crypture Desktop App - secure Dark Web browser with ML classification",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@radix-ui/react-select": "^2.2.6",
+    "axios": "^1.12.2"
+  },
+  "devDependencies": {
+    "electron": "^38.1.2",
+    "electron-builder": "^24.6.0",
+    "electron-reload": "^2.0.0-alpha.1"
+  },
+  "build": {
+    "appId": "com.crypture.desktop",
+    "productName": "Crypture",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "../Crypture/build/**/*",
+      "../NLP/**/*",
+      "../tor/**/*"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    }
+  }
+}
