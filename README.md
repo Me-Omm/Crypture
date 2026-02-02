@@ -41,6 +41,7 @@ BACKEND (NLP)
 
 📂 PROJECT FOLDER STRUCTURE
 
+```
 Crypture/
 │
 ├── crypture/          React Frontend
@@ -62,6 +63,8 @@ Crypture/
 │   └── package.json
 │
 └── README.md
+```
+
 
 --------------------------------------------------
 
@@ -128,11 +131,20 @@ Electron loads the React build and connects to the backend.
 .com
 .in
 
-📌 OUTPUT SHOWN TO USER
+--------------------------------------------------
 
-Website loaded inside Electron WebView
-Classification result (LEGAL or ILLEGAL)
-Confidence percentage
-Matched keywords
+🖼️ APPLICATION PREVIEW
+
+Home Screen  
+<img src="images/home.jpeg" width="800">
+
+Website Classification  
+<img src="images/search.jpeg" width="800">
+
+Legal Website Result  
+<img src="images/result.jpeg" width="800">
+
+Blocked Illegal Website  
+<img src="images/blocked.jpeg" width="800">
 
 
